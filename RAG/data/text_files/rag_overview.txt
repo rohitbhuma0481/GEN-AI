@@ -1,0 +1,45 @@
+Retrieval-Augmented Generation (RAG) combines a retriever that 
+    fetches relevant documents with a language model that generates answers grounded in those documents.
+    A production RAG system can be understood as two main pipelines, followed by generation:
+
+Indexing/Ingestion Pipeline
+Retrieval Pipeline
+
+These operate at different times.
+
+4. Indexing or ingestion pipeline
+
+The indexing pipeline prepares organizational knowledge for retrieval. It generally runs when documents are initially loaded or whenever knowledge changes.
+
+The flow is approximately:
+
+Documents → Loading → Parsing/Cleaning → Chunking → Embeddings → Vector Database
+
+Document loading
+
+Knowledge can originate from many sources:
+
+PDF
+Word
+HTML
+SharePoint
+Confluence
+product manuals
+support articles
+databases
+APIs
+
+A document loader extracts the content and associated metadata.
+
+Cleaning and parsing
+
+Raw documents often contain irrelevant information such as:
+
+headers
+footers
+repeated navigation
+page numbers
+formatting artifacts
+
+The text is parsed and cleaned before indexing. Good document extraction is critical because poor input quality results in poor retrieval.
+    

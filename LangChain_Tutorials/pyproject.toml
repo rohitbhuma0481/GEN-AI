@@ -1,0 +1,17 @@
+[project]
+name = "langchain-tutorials"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Rohit Bhuma", email = "rohitbhuma@bosch.com" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+langchain-tutorials = "langchain_tutorials:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"

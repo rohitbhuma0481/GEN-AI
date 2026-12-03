@@ -1,0 +1,13 @@
+This is a main text component used to build rag pipeline
+
+    RAG stands for Retrieval-Augmented Generation. It is an AI architecture that improves the responses of a Large Language Model by retrieving relevant information from an external knowledge source and supplying that information to the model before it generates an answer.
+
+A normal LLM answers primarily from information learned during training and from whatever context is placed in its current prompt. This creates several challenges:
+
+The model may not know an organization's private data.
+Its learned knowledge may be outdated.
+It can hallucinate information.
+Retraining or fine-tuning every time documents change is impractical.
+Large collections of documents cannot all be inserted into every prompt because of context-window, latency, and cost constraints.
+
+RAG addresses these problems by retrieving only the information relevant to the current question.    
